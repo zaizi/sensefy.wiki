@@ -21,9 +21,9 @@ vagrant up
 And that's it !
 Your Sensefy system will be running in the virtual machine  and accessible by default at the following URL :
 
-http://localhost:9090/SensefyUI/
-http://localhost:9090/solr/
-http://localhost:9090/mcf-crawler-ui/
+http://localhost:9090/SensefyUI     
+http://localhost:9090/solr    
+http://localhost:9090/mcf-crawler-ui    
  
 Note that the running system will be configured with a set of default configurations.
 Install Alfresco Amp
@@ -31,19 +31,19 @@ Install AMPs file
 Copy the content of amps folder into Alfresco/amps, where Alfresco it's the path to your Alfresco installation server (e.g. /opt/alfresco-4.2)
 Execute the following command:
  
-`cd AlfrescoHome`
-`sh bin/apply_amps.sh`
+`cd AlfrescoHome
+sh bin/apply_amps.sh`
  
 Note: In case your Alfresco installation does not provide such script, go here to understand how to install some AMPs file in your Alfresco
 
 # Index Single Alfresco
 To index your Alfresco instance we need to access the vagrant VM, configure your properties and run the update configuration script. Then just simply need to wait and the magic is done , your content will be indexed within minutes
 
-`vagrant ssh`
-`cd  /opt/sensefy-1.2/configuration`
-`sudo vi sensefy.properties`
-`cd /opt/sensefy-1.2/bin/config`
-`sudo sh updateSensefyConfig.sh`
+`vagrant ssh
+cd  /opt/sensefy-1.2/configuration
+sudo vi sensefy.properties
+cd /opt/sensefy-1.2/bin/config
+sudo sh updateSensefyConfig.sh`
 
 Edit sensefy.properties as follows:
 `# Sensefy Indexer Properties File`
@@ -71,6 +71,7 @@ Note: Search endpoints in Sensefy Search API use permission rules to allow certa
 
 Sensefy so far supports out of the box 2 Alfresco instances. To configure this it's not so much different from the single instance configuration :
 Then we simply need to wait and the magic is done
+
 `vagrant ssh
 sudo cd  /opt/sensefy-1.2/configuration
 sudo vi sensefy.properties *
@@ -95,7 +96,7 @@ sensefy.alfresco2.password=<your Alfresco password>`
  
 In case you want to configure LDAP authentication and authorization, configure Sensefy API AD properties in the same file:
 
-` # LDAP/AD configuration
+`# LDAP/AD configuration
 ldap.server=ldap://localhost:33389              # Endpoint for the LDAP/Active Directory server
 ldap.user.search.filter=(uid={0})               # Filter used to search the users for authentication. {0} will be replaced with the username provided at login
 ldap.user.search.base=ou=people                 # Base DN used to looking for people. User filter will be applied over this DN
