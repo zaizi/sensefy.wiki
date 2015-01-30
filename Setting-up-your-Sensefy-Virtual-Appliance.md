@@ -21,9 +21,9 @@ vagrant up
 And that's it !
 Your Sensefy system will be running in the virtual machine  and accessible by default at the following URL :
 
-http://localhost:9090/SensefyUI
-http://localhost:9090/solr
-http://localhost:9090/mcf-crawler-ui
+http://localhost:9090/SensefyUI/
+http://localhost:9090/solr/
+http://localhost:9090/mcf-crawler-ui/
  
 Note that the running system will be configured with a set of default configurations.
 Install Alfresco Amp
