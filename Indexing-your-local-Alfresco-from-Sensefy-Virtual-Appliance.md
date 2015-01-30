@@ -15,10 +15,7 @@ Open your Vagrant file created after you setup Sensefy VM for being edited
 vi Vagrantfile        
 2. Uncomment public network parameter to enable it. Save it.    
     
-`# Create a public network, which generally matched to bridged network.
-# Bridged networks make the machine appear as another physical device on
-# your network.
-config.vm.network "public_network"`
+`config.vm.network "public_network"`    
 3.  Restart Vagrant VM 
 vagrant reload   
 
