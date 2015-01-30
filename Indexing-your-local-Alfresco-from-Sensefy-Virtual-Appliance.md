@@ -1,18 +1,17 @@
 #A common Use Case
-It's likely you want to index an Alfresco instance based on the following parameters:
-You have Alfresco in your laptop (localhost)
-You just downloaded Sensefy as a Vagrant image and want to index that Alfresco
-Follow the next guide to understand how this can be achieved by adding two simple additional steps.
+It's likely you want to index an Alfresco instance based on the following parameters:    
+You have Alfresco in your laptop (localhost)    
+You just downloaded Sensefy as a Vagrant image and want to index that Alfresco    
+Follow the next guide to understand how this can be achieved by adding two simple additional steps.    
 
-#Step by Step guide
-##Install Sensefy Vagrant Box
-Install Sensefy Vagrant Box as described here
-Enable public network configuration in your Vagrant file
-Open your Vagrant file created after you setup Sensefy VM for being edited
-1. Vagrantfile should be located at the same level where the file Sensefy-1.2.box was deployed
- 
-vi Vagrantfile    
-2. Uncomment public network parameter to enable it. Save it.
+#Step by Step guide    
+##Install Sensefy Vagrant Box    
+Install Sensefy Vagrant Box as described here    
+Enable public network configuration in your Vagrant file    
+Open your Vagrant file created after you setup Sensefy VM for being edited    
+1. Vagrantfile should be located at the same level where the file Sensefy-1.2.box was deployed    
+vi Vagrantfile        
+2. Uncomment public network parameter to enable it. Save it.    
     
 `# Create a public network, which generally matched to bridged network.
 # Bridged networks make the machine appear as another physical device on
@@ -23,21 +22,21 @@ vagrant reload
 
 ##Change alfresco.host and share.host properties from localhost to local ip
 
-Obtain your local ip by running ifconfig or any equivalent command in your OS. 
-Edit your alfresco-global.properties to specify your ip in them:
-Note $ALFRESCO_BASE_DIR is the path to your Alfresco main folder
-vi $ALFRESCO_BASE_DIR/tomcat/shared/classes/alfresco-global.properties
+Obtain your local ip by running ifconfig or any equivalent command in your OS.     
+Edit your alfresco-global.properties to specify your ip in them:    
+Note $ALFRESCO_BASE_DIR is the path to your Alfresco main folder    
+vi $ALFRESCO_BASE_DIR/tomcat/shared/classes/alfresco-global.properties    
  
-Edit these values:
+Edit these values:    
 `#alfresco.host=localhost`    
 `alfresco.host=192.168.0.100 # This is a local ip example`    
  
 `#share.host=localhost`    
 `share.host=# This is a local ip example`
 
-3.  Apply Sensefy AMPs as described here
+3.  Apply Sensefy AMPs as described here    
 4. Restart alfresco    
-This is a command you may execute from the OS where you have installed Alfresco.
-AN example on a Linux workstation is:
+This is a command you may execute from the OS where you have installed Alfresco.    
+AN example on a Linux workstation is:    
  
-sh $ALFRESCO_BASE_DIR/alfresco.sh restart
+sh $ALFRESCO_BASE_DIR/alfresco.sh restart    
