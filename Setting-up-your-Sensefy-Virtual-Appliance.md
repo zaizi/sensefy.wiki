@@ -30,30 +30,31 @@ Note that the running system will be configured with a set of default configurat
 Install Alfresco Amp
 Install AMPs file
 Copy the content of amps folder into Alfresco/amps, where Alfresco it's the path to your Alfresco installation server (e.g. /opt/alfresco-4.2)
-Execute the following command
+Execute the following command:
  
-cd AlfrescoHome
-sh bin/apply_amps.sh
+`cd AlfrescoHome`
+`sh bin/apply_amps.sh`
  
 Note: In case your Alfresco installation does not provide such script, go here to understand how to install some AMPs file in your Alfresco
 
 # Index Single Alfresco
 To index your Alfresco instance we need to access the vagrant VM, configure your properties and run the update configuration script. Then just simply need to wait and the magic is done , your content will be indexed within minutes
-`
-vagrant ssh
-cd  /opt/sensefy-1.2/configuration
-sudo vi sensefy.properties *
-cd /opt/sensefy-1.2/bin/config
-sudo sh updateSensefyConfig.sh
+
+`vagrant ssh`
+`cd  /opt/sensefy-1.2/configuration`
+`sudo vi sensefy.properties`
+`cd /opt/sensefy-1.2/bin/config`
+`sudo sh updateSensefyConfig.sh`
+
 Edit sensefy.properties as follows:
-# Sensefy Indexer Properties File
-# Alfresco configurations
-sensefy.alfresco.server=<your Alfresco host URL>
-sensefy.alfresco.port=<your Alfresco port>
-sensefy.alfresco.path=<your Alfresco application path>
-sensefy.alfresco.user=<your Alfresco user>
-sensefy.alfresco.password=<your Alfresco password>
-`
+`# Sensefy Indexer Properties File`
+`# Alfresco configurations`
+`sensefy.alfresco.server=<your Alfresco host URL>`
+`sensefy.alfresco.port=<your Alfresco port>`
+`sensefy.alfresco.path=<your Alfresco application path>v
+`sensefy.alfresco.user=<your Alfresco user>`
+`sensefy.alfresco.password=<your Alfresco password>`
+
 
 In case you want to configure LDAP authentication and authorization, configure Sensefy API AD properties in the same file:
  
