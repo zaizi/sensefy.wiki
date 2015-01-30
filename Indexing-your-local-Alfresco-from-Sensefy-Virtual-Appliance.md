@@ -7,7 +7,7 @@ Follow the next guide to understand how this can be achieved by adding two simpl
 
 #Step by Step guide    
 ##Install Sensefy Vagrant Box    
-Install Sensefy Vagrant Box as described here    
+Install Sensefy Vagrant Box as described [here](https://github.com/zaizi/sensefy/wiki/Setting-up-your-Sensefy-Virtual-Appliance#install-sensefy-vagrant-box)    
 
 ##Enable public network configuration in your Vagrant file    
 Open your Vagrant file created after you setup Sensefy VM for being edited
@@ -33,7 +33,7 @@ vi $ALFRESCO_BASE_DIR/tomcat/shared/classes/alfresco-global.properties
 `#share.host=localhost`    
 `share.host=# This is a local ip example`
 
-* Apply Sensefy AMPs as described here    
+* Apply Sensefy AMPs as described [here](https://github.com/zaizi/sensefy/wiki/Setting-up-your-Sensefy-Virtual-Appliance#install-alfresco-amp)    
 * Restart alfresco    
 This is a command you may execute from the OS where you have installed Alfresco.    
 AN example on a Linux workstation is:    
