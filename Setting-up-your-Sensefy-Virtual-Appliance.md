@@ -118,24 +118,25 @@ sudo sh updateSensefyConfig.sh`
 
 Edit sensefy.properties as follows:
  
-`# Sensefy Indexer Properties File
-# 1 Alfresco configurations
-sensefy.alfresco.server=<your Alfresco host URL>
+Alfresco 1 configurations
+`sensefy.alfresco.server=<your Alfresco host URL>
 sensefy.alfresco.port=<your Alfresco port>
 sensefy.alfresco.path=<your Alfresco application path>
 sensefy.alfresco.user=<your Alfresco user>
-sensefy.alfresco.password=<your Alfresco password>
-# 2 Alfresco configurations
-sensefy.alfresco2.server=<your Alfresco host URL>
+sensefy.alfresco.password=<your Alfresco password>`
+
+Alfresco 2 configurations
+`sensefy.alfresco2.server=<your Alfresco host URL>
 sensefy.alfresco2.port=<your Alfresco port>
 sensefy.alfresco2.path=<your Alfresco application path>
 sensefy.alfresco2.user=<your Alfresco user>
-sensefy.alfresco2.password=<your Alfresco password>
-# Windows Shares configuration
-sensefy.shares.server=<your Windows Shares host URL>
-sensefy.shares.domain=<your Windows Shares authentication domain>
-sensefy.shares.user=<your Windows Shares administrator user>
-sensefy.shares.password=<your Windows Shares administrator password>` 
+sensefy.alfresco2.password=<your Alfresco password>`
+
+Windows Shares configuration
+`sensefy.shares.server=<your Windows Shares host URL>     
+sensefy.shares.domain=<your Windows Shares authentication domain>    
+sensefy.shares.user=<your Windows Shares administrator user>    
+sensefy.shares.password=<your Windows Shares administrator password>    ` 
 
 You may need to configure your AD in order to reach Share Folder with permissions. Do it as follows:
  
