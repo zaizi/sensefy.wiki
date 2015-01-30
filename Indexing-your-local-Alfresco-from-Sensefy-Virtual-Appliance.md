@@ -1,14 +1,16 @@
 #A common Use Case
 It's likely you want to index an Alfresco instance based on the following parameters:    
-You have Alfresco in your laptop (localhost)    
-You just downloaded Sensefy as a Vagrant image and want to index that Alfresco    
+* You have Alfresco in your laptop (localhost)    
+* You just downloaded Sensefy as a Vagrant image and want to index that Alfresco
+    
 Follow the next guide to understand how this can be achieved by adding two simple additional steps.    
 
 #Step by Step guide    
 ##Install Sensefy Vagrant Box    
 Install Sensefy Vagrant Box as described here    
-Enable public network configuration in your Vagrant file    
-Open your Vagrant file created after you setup Sensefy VM for being edited    
+
+##Enable public network configuration in your Vagrant file    
+Open your Vagrant file created after you setup Sensefy VM for being edited
 1. Vagrantfile should be located at the same level where the file Sensefy-1.2.box was deployed    
 vi Vagrantfile        
 2. Uncomment public network parameter to enable it. Save it.    
