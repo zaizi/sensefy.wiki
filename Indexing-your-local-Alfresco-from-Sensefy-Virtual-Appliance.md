@@ -11,8 +11,9 @@ Enable public network configuration in your Vagrant file
 Open your Vagrant file created after you setup Sensefy VM for being edited
 1. Vagrantfile should be located at the same level where the file Sensefy-1.2.box was deployed
  
-vi Vagrantfile
+vi Vagrantfile    
 2. Uncomment public network parameter to enable it. Save it.
+    
 `# Create a public network, which generally matched to bridged network.
 # Bridged networks make the machine appear as another physical device on
 # your network.
