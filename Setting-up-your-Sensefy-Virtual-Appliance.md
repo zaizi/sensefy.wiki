@@ -81,13 +81,13 @@ sudo sh updateSensefyConfig.sh`
 Edit sensefy.properties as follows:
  
 `# Sensefy Indexer Properties File
-# 1 Alfresco configurations
+#1 Alfresco configurations
 sensefy.alfresco.server=<your Alfresco host URL>
 sensefy.alfresco.port=<your Alfresco port>
 sensefy.alfresco.path=<your Alfresco application path>
 sensefy.alfresco.user=<your Alfresco user>
 sensefy.alfresco.password=<your Alfresco password>
-# 2 Alfresco configurations
+#2 Alfresco configurations
 sensefy.alfresco2.server=<your Alfresco host URL>
 sensefy.alfresco2.port=<your Alfresco port>
 sensefy.alfresco2.path=<your Alfresco application path>
