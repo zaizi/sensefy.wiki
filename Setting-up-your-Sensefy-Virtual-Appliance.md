@@ -36,6 +36,9 @@ sh bin/apply_amps.sh
  
 Note: In case your Alfresco installation does not provide such script, go here to understand how to install some AMPs file in your Alfresco    
 
+
+***
+
 # Index Single Alfresco
 To index your Alfresco instance we need to access the vagrant VM, configure your properties and run the update configuration script. Then just simply need to wait and the magic is done , your content will be indexed within minutes    
 
@@ -47,7 +50,6 @@ sudo sh updateSensefyConfig.sh
 
 Edit sensefy.properties as follows:    
 ## Sensefy Indexer Properties File    (Alfresco configurations)    
-***
     
 sensefy.alfresco.server=&lt;your Alfresco host URL&gt;    
 sensefy.alfresco.port=&lt;your Alfresco port&gt;    
@@ -67,6 +69,8 @@ ldap.group.search.base=ou=group                 # Base DN used to looking for gr
 ldap.group.role.attribute=cn                    # The group attribute containing the roles of the user    
 
 Note: Search endpoints in Sensefy Search API use permission rules to allow certain user performs requests to it. Right now only admin and user roles are allowed to access the search endpoint so the ldap.group.role.attribute content in LDAP/AD should contain either admin or user.    
+
+***
 
 #Install Multi Alfresco Instances
 
@@ -106,6 +110,9 @@ ldap.group.search.base=ou=group                 # Base DN used to looking for gr
 ldap.group.role.attribute=cn                    # The group attribute containing the roles of the user
 
 Note: Search endpoints in Sensefy Search API use permission rules to allow certain user performs requests to it. Right now only admin and user roles are allowed to access the search endpoint so the ldap.group.role.attribute content in LDAP/AD should contain either admin or user.
+
+
+***
 
 #Index Single/Multi Alfresco + Windows Shares 
 The final configuration offered by the basic Sensefy bundle is to index content both from Alfresco instances and a Windows Shares file system:
