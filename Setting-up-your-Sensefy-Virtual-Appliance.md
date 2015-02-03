@@ -14,7 +14,7 @@ https://docs.vagrantup.com/v2/installation/
 2) Download the last version of the Sensefy box from here :  Sensefy-1.2.box    
 
 cd $PROJECT_HOME    
-vagrant box add sensefy Sensefy-1.2.box    		        
+vagrant box add zaizi/sensefy    		        
 vagrant init sensefy           	     	
 vagrant up    	     
 
