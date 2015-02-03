@@ -49,7 +49,7 @@ cd /opt/sensefy-1.2/bin/config
 sudo sh updateSensefyConfig.sh    
 
 Edit sensefy.properties as follows:    
-## Sensefy Indexer Properties File    (Alfresco configurations)    
+### Sensefy Indexer Properties File    (Alfresco configurations)    
     
 sensefy.alfresco.server=&lt;your Alfresco host URL&gt;    
 sensefy.alfresco.port=&lt;your Alfresco port&gt;    
@@ -60,7 +60,7 @@ sensefy.alfresco.password=&lt;your Alfresco password&gt;
 
 In case you want to configure LDAP authentication and authorization, configure Sensefy API AD properties in the same file:    
  
-## LDAP/AD configuration    
+### LDAP/AD configuration    
 ldap.server=ldap://localhost:33389              \# _Endpoint for the LDAP/Active Directory server_    
 ldap.user.search.filter=(uid={0})               \# _Filter used to search the users for authentication.                                                                             {0} will be replaced with the username provided at login_    
 ldap.user.search.base=ou=people                 \# _Base DN used to looking for people. User filter will be applied over this DN_    
@@ -84,7 +84,7 @@ sudo sh updateSensefyConfig.sh
 
 Edit sensefy.properties as follows:    
 
-## Sensefy Indexer Properties File    
+### Sensefy Indexer Properties File    
 
 **Windows Shares configuration**        
 sensefy.shares.server=&lt;your Windows Shares host URL&gt;         
@@ -94,7 +94,7 @@ sensefy.shares.password=&lt;your Windows Shares administrator password&gt;
 
 You may need to configure your AD in order to reach Share Folder with permissions. Do it as follows:
  
-## LDAP/AD configuration
+### LDAP/AD configuration
 ldap.server=ldap://localhost:33389              \# _Endpoint for the LDAP/Active Directory server_    
 ldap.user.search.filter=(uid={0})               \# _Filter used to search the users for authentication.                                                                             {0} will be replaced with the username provided at login_    
 ldap.user.search.base=ou=people                 \# _Base DN used to looking for people. User filter will be applied over this DN_    
@@ -119,7 +119,7 @@ sudo sh updateSensefyConfig.sh
  
 Edit sensefy.properties as follows:    
  
-## Sensefy Indexer Properties File    
+### Sensefy Indexer Properties File    
 **Alfresco configurations**    
 sensefy.alfresco.server=&lt;your Alfresco host URL&gt;    
 sensefy.alfresco.port=&lt;your Alfresco port&gt;    
@@ -135,7 +135,7 @@ sensefy.alfresco2.password=&lt;your Alfresco password&gt;
  
 In case you want to configure LDAP authentication and authorization, configure Sensefy API AD properties in the same file:    
 
-## LDAP/AD configuration
+### LDAP/AD configuration
 ldap.server=ldap://localhost:33389              \# _Endpoint for the LDAP/Active Directory server_    
 ldap.user.search.filter=(uid={0})               \# _Filter used to search the users for authentication.                                                                             {0} will be replaced with the username provided at login_    
 ldap.user.search.base=ou=people                 \# _Base DN used to looking for people. User filter will be applied over this DN_    
@@ -160,7 +160,7 @@ sudo sh updateSensefyConfig.sh
 
 Edit sensefy.properties as follows:    
 
-## Sensefy Indexer Properties File    
+### Sensefy Indexer Properties File    
 **Alfresco 1 configurations**        
 sensefy.alfresco.server=&lt;your Alfresco host URL&gt;    
 sensefy.alfresco.port=&lt;your Alfresco port&gt;    
@@ -185,7 +185,7 @@ sensefy.shares.password=&lt;your Windows Shares administrator password&gt;
 
 You may need to configure your AD in order to reach Share Folder with permissions. Do it as follows:
  
-## LDAP/AD configuration
+### LDAP/AD configuration
 ldap.server=ldap://localhost:33389              \# _Endpoint for the LDAP/Active Directory server_    
 ldap.user.search.filter=(uid={0})               \# _Filter used to search the users for authentication.                                                                             {0} will be replaced with the username provided at login_    
 ldap.user.search.base=ou=people                 \# _Base DN used to looking for people. User filter will be applied over this DN_    
