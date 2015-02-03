@@ -19,7 +19,7 @@ vagrant init sensefy
 vagrant up    	     
 
 And that's it !
-Your Sensefy system will be running in the virtual machine  and accessible by default at the following URL :
+Your Sensefy system will be running in the virtual machine  and accessible by default in your local machine at the following URLs :
 
 http://localhost:9090/SensefyUI         
 http://localhost:9090/solr        
