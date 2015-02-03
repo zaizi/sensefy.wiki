@@ -152,11 +152,11 @@ sensefy.shares.password=&lt;your Windows Shares administrator password&gt;
 You may need to configure your AD in order to reach Share Folder with permissions. Do it as follows:
  
 ## LDAP/AD configuration
-ldap.server=ldap://localhost:33389              \# Endpoint for the LDAP/Active Directory server    
-ldap.user.search.filter=(uid={0})               \# Filter used to search the users for authentication.                                                                             {0} will be replaced with the username provided at login    
-ldap.user.search.base=ou=people                 \# Base DN used to looking for people. User filter will be applied over this DN    
-ldap.group.search.filter=(uniquemember={0})     \# Filter used to looking for the groups containing the user roles (permissions). {0} will be replaced by the username provided at login    
-ldap.group.search.base=ou=group                 \# Base DN used to looking for groups containing the user roles (permissions). Group filter will be applied over this DN    
-ldap.group.role.attribute=cn                    \# The group attribute containing the roles of the user     
+ldap.server=ldap://localhost:33389              \# _Endpoint for the LDAP/Active Directory server_    
+ldap.user.search.filter=(uid={0})               \# _Filter used to search the users for authentication.                                                                             {0} will be replaced with the username provided at login_    
+ldap.user.search.base=ou=people                 \# _Base DN used to looking for people. User filter will be applied over this DN_    
+ldap.group.search.filter=(uniquemember={0})     \# _Filter used to looking for the groups containing the user roles (permissions). {0} will be replaced by the username provided at login_    
+ldap.group.search.base=ou=group                 \# _Base DN used to looking for groups containing the user roles (permissions). Group filter will be applied over this DN_    
+ldap.group.role.attribute=cn                    \# _The group attribute containing the roles of the user_     
 
 Note: Search endpoints in Sensefy Search API use permission rules to allow certain user performs requests to it. Right now only admin and user roles are allowed to access the search endpoint so the ldap.group.role.attribute content in LDAP/AD should contain either admin or user.
