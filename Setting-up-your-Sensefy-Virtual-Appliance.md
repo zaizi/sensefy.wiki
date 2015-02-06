@@ -15,7 +15,7 @@ https://docs.vagrantup.com/v2/installation/
 
 cd $PROJECT_HOME    
 vagrant box add zaizi/sensefy    		        
-vagrant init sensefy           	     	
+vagrant init zaizi/sensefy           	     	
 vagrant up    	     
 
 And that's it !
