@@ -25,7 +25,18 @@ http://localhost:9090/SensefyUI/
 http://localhost:9090/solr        
 http://localhost:9090/mcf-crawler-ui        
  
-Note that the running system will be configured with a set of default configurations.       
+Note that the running system will be configured with a set of default configurations.  
+You may now want to index your repositories according to your use case:
+* [Index Single Alfresco](https://github.com/zaizi/sensefy/wiki/Setting-up-your-Sensefy-Virtual-Appliance#index-single-alfresco)
+* [Index Windows Share](https://github.com/zaizi/sensefy/wiki/Setting-up-your-Sensefy-Virtual-Appliance#index-windows-shares)
+* [Index Multiple Alfresco instances](https://github.com/zaizi/sensefy/wiki/Setting-up-your-Sensefy-Virtual-Appliance#install-multi-alfresco-instances)
+* [Index Multiple Alfrescos + Windows Share](https://github.com/zaizi/sensefy/wiki/Setting-up-your-Sensefy-Virtual-Appliance#index-singlemulti-alfresco--windows-shares)
+    
+
+Follow those instructions but don't forget to install Sensefy AMPs in those Alfresco you want to index!    
+
+***
+     
 #Install Alfresco Amp
 Install AMPs file    
 Copy the content of amps folder into Alfresco/amps, where Alfresco it's the path to your Alfresco installation server (e.g. /opt/alfresco-4.2)    
