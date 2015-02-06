@@ -34,8 +34,9 @@ Execute the following command:
 cd AlfrescoHome    
 sh bin/apply_amps.sh    
  
-Note: In case your Alfresco installation does not provide such script, go here to understand how to install some AMPs file in your Alfresco    
+Note: In case your Alfresco installation does not provide such script, go [here](http://docs.alfresco.com/4.1/tasks/amp-install.html) to understand how to install some AMPs file in your Alfresco    
 
+You may want to index some local Alfresco (i.e. from your localhost machine) to Sensefy Virtual appliance. [Here](https://github.com/zaizi/sensefy/wiki/Indexing-your-local-Alfresco-from-Sensefy-Virtual-Appliance) you can find a tutorial on how to get this done
 
 ***
 
