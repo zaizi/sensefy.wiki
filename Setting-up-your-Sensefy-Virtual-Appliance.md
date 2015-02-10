@@ -39,7 +39,7 @@ Follow those instructions but don't forget to install Sensefy AMPs in those Alfr
      
 #Install Alfresco Amp
 Install AMPs file    
-Copy the content of amps folder into Alfresco/amps, where Alfresco it's the path to your Alfresco installation server (e.g. /opt/alfresco-4.2)    
+Copy the content of amps folder from Sensefy vagrant box (/opt/sensefy-1,2/amps) into Alfresco/amps, where Alfresco it's the path to your Alfresco installation server (e.g. /opt/alfresco-4.2)    
 Execute the following command:    
  
 cd AlfrescoHome    
