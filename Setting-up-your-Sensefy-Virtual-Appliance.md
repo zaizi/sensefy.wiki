@@ -11,7 +11,7 @@ https://docs.vagrantup.com/v2/installation/
 
 # Install Sensefy Vagrant Box
 1) Locate a directory to be your Project home, let's call it $PROJECT_HOME    
-2) Download the last version of the Sensefy box from here :  Sensefy-1.2.box    
+2) Download the last version of the Sensefy box by running the following commands: 
 
 cd $PROJECT_HOME    
 vagrant box add zaizi/sensefy    		        
