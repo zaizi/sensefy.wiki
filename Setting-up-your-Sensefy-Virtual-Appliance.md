@@ -13,10 +13,12 @@ https://docs.vagrantup.com/v2/installation/
 1) Locate a directory to be your Project home, let's call it $PROJECT_HOME    
 2) Download the last version of the Sensefy box by running the following commands: 
 
+`
 cd $PROJECT_HOME    
 vagrant box add zaizi/sensefy    		        
 vagrant init zaizi/sensefy           	     	
 vagrant up    	     
+`   
 
 And that's it !
 Your Sensefy system will be running in the virtual machine  and accessible by default in your local machine at the following URLs :
