@@ -59,6 +59,7 @@ To index your Alfresco instance we need to access the vagrant VM, configure your
 
 
 Log in the virtual appliance terminal by running:    
+    
 vagrant ssh      
        
     
