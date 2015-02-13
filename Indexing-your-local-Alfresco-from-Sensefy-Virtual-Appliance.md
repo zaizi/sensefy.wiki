@@ -26,12 +26,16 @@ Edit your alfresco-global.properties to specify your ip in them:
 Note $ALFRESCO_BASE_DIR is the path to your Alfresco main folder    
 vi $ALFRESCO_BASE_DIR/tomcat/shared/classes/alfresco-global.properties    
  
-* Edit these values:    
+* Edit this value:    
 `#alfresco.host=localhost`    
 `alfresco.host=192.168.0.100 # This is a local ip example`    
  
-`#share.host=localhost`    
-`share.host=# This is a local ip example`
+And double check you have the next attribute in your alfresco-global.properties:
+    
+`alfresco.port=8080`     
+    
+Note this value is normally set to 8080 unless it's intentionally changed. If that value is not present in your alfresco-global.properties please add it as well.   
+   
 
 * Apply Sensefy AMPs as described [here](https://github.com/zaizi/sensefy/wiki/Setting-up-your-Sensefy-Virtual-Appliance#install-alfresco-amp)    
 * Restart alfresco    
