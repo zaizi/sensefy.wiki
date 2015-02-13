@@ -54,7 +54,13 @@ You may want to index some local Alfresco (i.e. from your localhost machine) to 
 # Index Single Alfresco
 To index your Alfresco instance we need to access the vagrant VM, configure your properties and run the update configuration script. Then just simply need to wait and the magic is done , your content will be indexed within minutes    
 
+
+
+Log in the virtual appliance terminal by running:    
 vagrant ssh    
+    
+Once inside, run the following commands:    
+    
 cd  /opt/sensefy-1.2/configuration    
 sudo vi sensefy.properties    
 cd /opt/sensefy-1.2/bin/config    
