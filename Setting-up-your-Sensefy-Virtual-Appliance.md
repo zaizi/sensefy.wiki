@@ -23,9 +23,9 @@ vagrant up__
 And that's it !
 Your Sensefy system will be running in the virtual machine  and accessible by default in your local machine at the following URLs :
 
-http://localhost:9090/SensefyUI/         
+__http://localhost:9090/SensefyUI/         
 http://localhost:9090/solr        
-http://localhost:9090/mcf-crawler-ui        
+http://localhost:9090/mcf-crawler-ui__        
  
 Note that the running system will be configured with a set of default configurations.  
 You may now want to index your repositories according to your use case:
@@ -44,8 +44,8 @@ Install AMPs file
 Copy the content of amps folder from Sensefy vagrant box (/opt/sensefy-1,2/amps) into Alfresco/amps, where Alfresco it's the path to your Alfresco installation server (e.g. /opt/alfresco-4.2)    
 Execute the following command:    
  
-cd AlfrescoHome    
-sh bin/apply_amps.sh    
+__cd AlfrescoHome    
+sh bin/apply_amps.sh__    
  
 Note: In case your Alfresco installation does not provide such script, go [here](http://docs.alfresco.com/4.1/tasks/amp-install.html) to understand how to install some AMPs file in your Alfresco    
 
@@ -60,15 +60,15 @@ To index your Alfresco instance we need to access the vagrant VM, configure your
 
 Log in the virtual appliance terminal by running:    
     
-vagrant ssh      
+__vagrant ssh__      
        
     
 Once inside, run the following commands:    
     
-cd  /opt/sensefy-1.2/configuration    
+__cd  /opt/sensefy-1.2/configuration    
 sudo vi sensefy.properties    
 cd /opt/sensefy-1.2/bin/config    
-sudo sh updateSensefyConfig.sh    
+sudo sh updateSensefyConfig.sh__    
 
 Edit sensefy.properties as follows:    
 ### Sensefy Indexer Properties File    (Alfresco configurations)    
@@ -100,16 +100,16 @@ Then we simply need to wait and the magic is done
  
 Log in the virtual appliance terminal by running:    
     
-vagrant ssh      
+__vagrant ssh__      
        
     
 Once inside, run the following commands:    
     
 
-cd  /opt/sensefy-1.2/configuration    
+__cd  /opt/sensefy-1.2/configuration    
 sudo vi sensefy.properties    
 cd /opt/sensefy-1.2/bin/config    
-sudo sh updateSensefyConfig.sh    
+sudo sh updateSensefyConfig.sh__    
 
 Edit sensefy.properties as follows:    
 
@@ -142,16 +142,16 @@ Then we simply need to wait and the magic is done
 
 Log in the virtual appliance terminal by running:    
     
-vagrant ssh      
+__vagrant ssh__      
        
     
 Once inside, run the following commands:    
     
    
-sudo cd  /opt/sensefy-1.2/configuration    
+__sudo cd  /opt/sensefy-1.2/configuration    
 sudo vi sensefy.properties     
 cd /opt/sensefy-1.2/bin/config    
-sudo sh updateSensefyConfig.sh    
+sudo sh updateSensefyConfig.sh__    
  
 Edit sensefy.properties as follows:    
  
@@ -190,16 +190,16 @@ Then we simply need to wait and the magic is done
  
 Log in the virtual appliance terminal by running:    
     
-vagrant ssh      
+__vagrant ssh__      
        
     
 Once inside, run the following commands:    
     
 
-cd  /opt/sensefy-1.2/configuration    
+__cd  /opt/sensefy-1.2/configuration    
 sudo vi sensefy.properties    
 cd /opt/sensefy-1.2/bin/config    
-sudo sh updateSensefyConfig.sh    
+sudo sh updateSensefyConfig.sh__    
 
 Edit sensefy.properties as follows:    
 
