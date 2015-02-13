@@ -161,8 +161,9 @@ sensefy.alfresco.server=&lt;your Alfresco host URL&gt;
 sensefy.alfresco.port=&lt;your Alfresco port&gt;    
 sensefy.alfresco.path=&lt;your Alfresco application path&gt;    
 sensefy.alfresco.user=&lt;your Alfresco user&gt;    
-sensefy.alfresco.password=&lt;your Alfresco password&gt;    
-**Alfresco 2 configurations  **     
+sensefy.alfresco.password=&lt;your Alfresco password&gt;     
+       
+**Alfresco 2 configurations**     
 sensefy.alfresco2.server=&lt;your Alfresco host URL&gt;    
 sensefy.alfresco2.port=&lt;your Alfresco port&gt;    
 sensefy.alfresco2.path=&lt;your Alfresco application path&gt;    
