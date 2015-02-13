@@ -98,7 +98,14 @@ Note: Search endpoints in Sensefy Search API use permission rules to allow certa
 This configuration offered by the basic Sensefy bundle is to index content from Windows Shares file system.
 Then we simply need to wait and the magic is done 
  
-vagrant ssh
+Log in the virtual appliance terminal by running:    
+    
+vagrant ssh      
+       
+    
+Once inside, run the following commands:    
+    
+
 cd  /opt/sensefy-1.2/configuration    
 sudo vi sensefy.properties    
 cd /opt/sensefy-1.2/bin/config    
@@ -133,7 +140,14 @@ Note: Search endpoints in Sensefy Search API use permission rules to allow certa
 Sensefy so far supports out of the box 2 Alfresco instances. To configure this it's not so much different from the single instance configuration :    
 Then we simply need to wait and the magic is done    
 
-vagrant ssh    
+Log in the virtual appliance terminal by running:    
+    
+vagrant ssh      
+       
+    
+Once inside, run the following commands:    
+    
+   
 sudo cd  /opt/sensefy-1.2/configuration    
 sudo vi sensefy.properties     
 cd /opt/sensefy-1.2/bin/config    
@@ -174,7 +188,14 @@ Note: Search endpoints in Sensefy Search API use permission rules to allow certa
 The final configuration offered by the basic Sensefy bundle is to index content both from Alfresco instances and a Windows Shares file system:
 Then we simply need to wait and the magic is done 
  
-vagrant ssh
+Log in the virtual appliance terminal by running:    
+    
+vagrant ssh      
+       
+    
+Once inside, run the following commands:    
+    
+
 cd  /opt/sensefy-1.2/configuration    
 sudo vi sensefy.properties    
 cd /opt/sensefy-1.2/bin/config    
